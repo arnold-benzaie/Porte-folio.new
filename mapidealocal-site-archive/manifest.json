@@ -1,0 +1,1082 @@
+{
+  "source": "https://www.mapidealocal.com/fr",
+  "capturedAt": "2026-05-23T15:30:38.146Z",
+  "limits": {
+    "maxPages": 120,
+    "maxAssets": 1500,
+    "maxBytes": 83886080
+  },
+  "totals": {
+    "pagesFetched": 4,
+    "assetsFetched": 129,
+    "bytesFetched": 6922642,
+    "files": 133,
+    "errors": 0
+  },
+  "records": [
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fr",
+      "url": "https://www.mapidealocal.com/fr",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 59692,
+      "file": "snapshot/www/mapidealocal/com/fr/index.html"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/favicon3.png",
+      "url": "https://www.mapidealocal.com/images/favicon3.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 28572,
+      "file": "snapshot/www/mapidealocal/com/images/favicon3.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/font-awesome.css",
+      "url": "https://www.mapidealocal.com/css/font-awesome.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 73385,
+      "file": "snapshot/www/mapidealocal/com/css/font-awesome.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/flaticon.css",
+      "url": "https://www.mapidealocal.com/css/flaticon.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 5455,
+      "file": "snapshot/www/mapidealocal/com/css/flaticon.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/slick.css",
+      "url": "https://www.mapidealocal.com/css/slick.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 1794,
+      "file": "snapshot/www/mapidealocal/com/css/slick.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/slick-theme.css",
+      "url": "https://www.mapidealocal.com/css/slick-theme.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 3007,
+      "file": "snapshot/www/mapidealocal/com/css/slick-theme.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/magnific-popup.css",
+      "url": "https://www.mapidealocal.com/css/magnific-popup.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 6364,
+      "file": "snapshot/www/mapidealocal/com/css/magnific-popup.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/style.css?v15",
+      "url": "https://www.mapidealocal.com/css/style.css?v15",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 308173,
+      "file": "snapshot/www/mapidealocal/com/css/style.325fb79638.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/woocommerce.css",
+      "url": "https://www.mapidealocal.com/css/woocommerce.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 50232,
+      "file": "snapshot/www/mapidealocal/com/css/woocommerce.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/css/royal-preload.css",
+      "url": "https://www.mapidealocal.com/css/royal-preload.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 7358,
+      "file": "snapshot/www/mapidealocal/com/css/royal-preload.css"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/logo-black.png",
+      "url": "https://www.mapidealocal.com/images/logo-black.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 107142,
+      "file": "snapshot/www/mapidealocal/com/images/logo-black.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/logo.png",
+      "url": "https://www.mapidealocal.com/images/logo.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 72570,
+      "file": "snapshot/www/mapidealocal/com/images/logo.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/fr-flag.png",
+      "url": "https://www.mapidealocal.com/images/fr-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2512,
+      "file": "snapshot/www/mapidealocal/com/images/fr-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/lang/ca",
+      "url": "https://www.mapidealocal.com/ca",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 59700,
+      "file": "snapshot/www/mapidealocal/com/ca/index.html"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/ca-flag.png",
+      "url": "https://www.mapidealocal.com/images/ca-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 27109,
+      "file": "snapshot/www/mapidealocal/com/images/ca-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/lang/es",
+      "url": "https://www.mapidealocal.com/es",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 59249,
+      "file": "snapshot/www/mapidealocal/com/es/index.html"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/es-flag.png",
+      "url": "https://www.mapidealocal.com/images/es-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 102310,
+      "file": "snapshot/www/mapidealocal/com/images/es-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/uk-flag.png",
+      "url": "https://www.mapidealocal.com/images/uk-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 20033,
+      "file": "snapshot/www/mapidealocal/com/images/uk-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/lang/arg",
+      "url": "https://www.mapidealocal.com/arg",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 59259,
+      "file": "snapshot/www/mapidealocal/com/arg/index.html"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/arg-flag.png",
+      "url": "https://www.mapidealocal.com/images/arg-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 25151,
+      "file": "snapshot/www/mapidealocal/com/images/arg-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/ie-flag.png",
+      "url": "https://www.mapidealocal.com/images/ie-flag.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2827,
+      "file": "snapshot/www/mapidealocal/com/images/ie-flag.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/review-card01.webp",
+      "url": "https://www.mapidealocal.com/images/review-card01.webp",
+      "status": 200,
+      "contentType": "",
+      "bytes": 49626,
+      "file": "snapshot/www/mapidealocal/com/images/review-card01.webp"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/p-arrow1.png",
+      "url": "https://www.mapidealocal.com/images/p-arrow1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5830,
+      "file": "snapshot/www/mapidealocal/com/images/p-arrow1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/p-arrow2-1.png",
+      "url": "https://www.mapidealocal.com/images/p-arrow2-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5336,
+      "file": "snapshot/www/mapidealocal/com/images/p-arrow2-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/review-card02.jpg",
+      "url": "https://www.mapidealocal.com/images/review-card02.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 160654,
+      "file": "snapshot/www/mapidealocal/com/images/review-card02.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/jquery.min.js",
+      "url": "https://www.mapidealocal.com/js/jquery.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 96783,
+      "file": "snapshot/www/mapidealocal/com/js/jquery.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/slick.min.js",
+      "url": "https://www.mapidealocal.com/js/slick.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 42863,
+      "file": "snapshot/www/mapidealocal/com/js/slick.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/jquery.magnific-popup.min.js",
+      "url": "https://www.mapidealocal.com/js/jquery.magnific-popup.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 20947,
+      "file": "snapshot/www/mapidealocal/com/js/jquery.magnific-popup.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/jquery.isotope.min.js",
+      "url": "https://www.mapidealocal.com/js/jquery.isotope.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 15955,
+      "file": "snapshot/www/mapidealocal/com/js/jquery.isotope.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/easypiechart.js",
+      "url": "https://www.mapidealocal.com/js/easypiechart.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 3990,
+      "file": "snapshot/www/mapidealocal/com/js/easypiechart.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/jquery.countdown.min.js",
+      "url": "https://www.mapidealocal.com/js/jquery.countdown.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 1310,
+      "file": "snapshot/www/mapidealocal/com/js/jquery.countdown.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/particles.min.js",
+      "url": "https://www.mapidealocal.com/js/particles.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 23364,
+      "file": "snapshot/www/mapidealocal/com/js/particles.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/scripts.js",
+      "url": "https://www.mapidealocal.com/js/scripts.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 30766,
+      "file": "snapshot/www/mapidealocal/com/js/scripts.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/header-mobile.js",
+      "url": "https://www.mapidealocal.com/js/header-mobile.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 3954,
+      "file": "snapshot/www/mapidealocal/com/js/header-mobile.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/js/royal_preloader.min.js",
+      "url": "https://www.mapidealocal.com/js/royal_preloader.min.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 9244,
+      "file": "snapshot/www/mapidealocal/com/js/royal_preloader.min.js"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.eot",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.eot",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 129648,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.eot?",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.eot?",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 129648,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.woff2",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 74656,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.woff2"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.woff",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 87544,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.woff"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.ttf",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 129344,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.ttf"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-brands-400.svg",
+      "url": "https://www.mapidealocal.com/fonts/fa-brands-400.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 691865,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-brands-400.svg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.eot",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.eot",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 34388,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.eot?",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.eot?",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 34388,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.woff2",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 13584,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.woff2"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.woff",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 16804,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.woff"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.ttf",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 34092,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.ttf"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-regular-400.svg",
+      "url": "https://www.mapidealocal.com/fonts/fa-regular-400.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 144451,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-regular-400.svg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.eot",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.eot",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 186708,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.eot?",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.eot?",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 186708,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.woff2",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 74328,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.woff2"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.woff",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 96256,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.woff"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.ttf",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 186424,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.ttf"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/fa-solid-900.svg",
+      "url": "https://www.mapidealocal.com/fonts/fa-solid-900.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 816852,
+      "file": "snapshot/www/mapidealocal/com/fonts/fa-solid-900.svg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.eot",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.eot",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 22522,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.eot?",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.eot?",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 22522,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.woff2",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 12024,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.woff2"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.woff",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 14024,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.woff"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.ttf",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 22344,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.ttf"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/Flaticon.svg",
+      "url": "https://www.mapidealocal.com/fonts/Flaticon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 159057,
+      "file": "snapshot/www/mapidealocal/com/fonts/Flaticon.svg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/slick.eot",
+      "url": "https://www.mapidealocal.com/fonts/slick.eot",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 2048,
+      "file": "snapshot/www/mapidealocal/com/fonts/slick.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/slick.eot?",
+      "url": "https://www.mapidealocal.com/fonts/slick.eot?",
+      "status": 200,
+      "contentType": "application/vnd.ms-fontobject",
+      "bytes": 2048,
+      "file": "snapshot/www/mapidealocal/com/fonts/slick.eot"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/slick.woff",
+      "url": "https://www.mapidealocal.com/fonts/slick.woff",
+      "status": 200,
+      "contentType": "font/woff",
+      "bytes": 1380,
+      "file": "snapshot/www/mapidealocal/com/fonts/slick.woff"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/slick.ttf",
+      "url": "https://www.mapidealocal.com/fonts/slick.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 1892,
+      "file": "snapshot/www/mapidealocal/com/fonts/slick.ttf"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/fonts/slick.svg",
+      "url": "https://www.mapidealocal.com/fonts/slick.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2152,
+      "file": "snapshot/www/mapidealocal/com/fonts/slick.svg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-overlay-home1.png",
+      "url": "https://www.mapidealocal.com/images/bg-overlay-home1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10621,
+      "file": "snapshot/www/mapidealocal/com/images/bg-overlay-home1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/top-price1.png",
+      "url": "https://www.mapidealocal.com/images/top-price1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6056,
+      "file": "snapshot/www/mapidealocal/com/images/top-price1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bot-price1.png",
+      "url": "https://www.mapidealocal.com/images/bot-price1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4938,
+      "file": "snapshot/www/mapidealocal/com/images/bot-price1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/top-price2.png",
+      "url": "https://www.mapidealocal.com/images/top-price2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6041,
+      "file": "snapshot/www/mapidealocal/com/images/top-price2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bot-price2.png",
+      "url": "https://www.mapidealocal.com/images/bot-price2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4992,
+      "file": "snapshot/www/mapidealocal/com/images/bot-price2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/top-price3.png",
+      "url": "https://www.mapidealocal.com/images/top-price3.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5949,
+      "file": "snapshot/www/mapidealocal/com/images/top-price3.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bot-price3.png",
+      "url": "https://www.mapidealocal.com/images/bot-price3.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4631,
+      "file": "snapshot/www/mapidealocal/com/images/bot-price3.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-testi2.png",
+      "url": "https://www.mapidealocal.com/images/bg-testi2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3081,
+      "file": "snapshot/www/mapidealocal/com/images/bg-testi2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-bot-home1.png",
+      "url": "https://www.mapidealocal.com/images/bg-bot-home1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 32850,
+      "file": "snapshot/www/mapidealocal/com/images/bg-bot-home1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape-process-1.png",
+      "url": "https://www.mapidealocal.com/images/shape-process-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3959,
+      "file": "snapshot/www/mapidealocal/com/images/shape-process-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape2-home1.png",
+      "url": "https://www.mapidealocal.com/images/shape2-home1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5059,
+      "file": "snapshot/www/mapidealocal/com/images/shape2-home1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape3-home1.png",
+      "url": "https://www.mapidealocal.com/images/shape3-home1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10108,
+      "file": "snapshot/www/mapidealocal/com/images/shape3-home1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape-team-1.png",
+      "url": "https://www.mapidealocal.com/images/shape-team-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6395,
+      "file": "snapshot/www/mapidealocal/com/images/shape-team-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-maps2-1.png",
+      "url": "https://www.mapidealocal.com/images/bg-maps2-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 104729,
+      "file": "snapshot/www/mapidealocal/com/images/bg-maps2-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-testi-team.png",
+      "url": "https://www.mapidealocal.com/images/bg-testi-team.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 129545,
+      "file": "snapshot/www/mapidealocal/com/images/bg-testi-team.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-sabout-home2.png",
+      "url": "https://www.mapidealocal.com/images/bg-sabout-home2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3806,
+      "file": "snapshot/www/mapidealocal/com/images/bg-sabout-home2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-sblog-home2.png",
+      "url": "https://www.mapidealocal.com/images/bg-sblog-home2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2946,
+      "file": "snapshot/www/mapidealocal/com/images/bg-sblog-home2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape-home3.png",
+      "url": "https://www.mapidealocal.com/images/shape-home3.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 130822,
+      "file": "snapshot/www/mapidealocal/com/images/shape-home3.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-header-home4.png",
+      "url": "https://www.mapidealocal.com/images/bg-header-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13922,
+      "file": "snapshot/www/mapidealocal/com/images/bg-header-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape1-home4.png",
+      "url": "https://www.mapidealocal.com/images/shape1-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4780,
+      "file": "snapshot/www/mapidealocal/com/images/shape1-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg1-home4.png",
+      "url": "https://www.mapidealocal.com/images/bg1-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6232,
+      "file": "snapshot/www/mapidealocal/com/images/bg1-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg1-box2.png",
+      "url": "https://www.mapidealocal.com/images/bg1-box2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 990,
+      "file": "snapshot/www/mapidealocal/com/images/bg1-box2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg2-box2.png",
+      "url": "https://www.mapidealocal.com/images/bg2-box2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1724,
+      "file": "snapshot/www/mapidealocal/com/images/bg2-box2.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape2-home4.png",
+      "url": "https://www.mapidealocal.com/images/shape2-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10841,
+      "file": "snapshot/www/mapidealocal/com/images/shape2-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape3-home4.png",
+      "url": "https://www.mapidealocal.com/images/shape3-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5135,
+      "file": "snapshot/www/mapidealocal/com/images/shape3-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/top2-price-home6.png",
+      "url": "https://www.mapidealocal.com/images/top2-price-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3638,
+      "file": "snapshot/www/mapidealocal/com/images/top2-price-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-price-2-bottom.png",
+      "url": "https://www.mapidealocal.com/images/bg-price-2-bottom.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 717,
+      "file": "snapshot/www/mapidealocal/com/images/bg-price-2-bottom.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape4-home4.png",
+      "url": "https://www.mapidealocal.com/images/shape4-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4754,
+      "file": "snapshot/www/mapidealocal/com/images/shape4-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/shape5-home4.png",
+      "url": "https://www.mapidealocal.com/images/shape5-home4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 20423,
+      "file": "snapshot/www/mapidealocal/com/images/shape5-home4.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/footer-5.jpg",
+      "url": "https://www.mapidealocal.com/images/footer-5.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 101218,
+      "file": "snapshot/www/mapidealocal/com/images/footer-5.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape1-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape1-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8061,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape1-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape2-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape2-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 7817,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape2-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-team-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-team-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8196,
+      "file": "snapshot/www/mapidealocal/com/images/bg-team-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape3-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape3-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 14913,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape3-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-progress-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-progress-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6244,
+      "file": "snapshot/www/mapidealocal/com/images/bg-progress-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-bottom-home5.jpg",
+      "url": "https://www.mapidealocal.com/images/bg-bottom-home5.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 26183,
+      "file": "snapshot/www/mapidealocal/com/images/bg-bottom-home5.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-banner-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-banner-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 22077,
+      "file": "snapshot/www/mapidealocal/com/images/bg-banner-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape1-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape1-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8623,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape1-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape2-home6.jpg",
+      "url": "https://www.mapidealocal.com/images/bg-shape2-home6.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 9847,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape2-home6.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-box1-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-box1-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 642,
+      "file": "snapshot/www/mapidealocal/com/images/bg-box1-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-box2-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-box2-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 685,
+      "file": "snapshot/www/mapidealocal/com/images/bg-box2-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape4-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape4-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 7117,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape4-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg3-dots-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg3-dots-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 988,
+      "file": "snapshot/www/mapidealocal/com/images/bg3-dots-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/top3-price-home6.png",
+      "url": "https://www.mapidealocal.com/images/top3-price-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3504,
+      "file": "snapshot/www/mapidealocal/com/images/top3-price-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bot1-price-home6.png",
+      "url": "https://www.mapidealocal.com/images/bot1-price-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2483,
+      "file": "snapshot/www/mapidealocal/com/images/bot1-price-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape3-home6.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape3-home6.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3421,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape3-home6.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-banner-black.png",
+      "url": "https://www.mapidealocal.com/images/bg-banner-black.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 629279,
+      "file": "snapshot/www/mapidealocal/com/images/bg-banner-black.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-service-home7.png",
+      "url": "https://www.mapidealocal.com/images/bg-service-home7.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10898,
+      "file": "snapshot/www/mapidealocal/com/images/bg-service-home7.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-process-home7.png",
+      "url": "https://www.mapidealocal.com/images/bg-process-home7.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 196225,
+      "file": "snapshot/www/mapidealocal/com/images/bg-process-home7.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-pricing-home7.png",
+      "url": "https://www.mapidealocal.com/images/bg-pricing-home7.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 73320,
+      "file": "snapshot/www/mapidealocal/com/images/bg-pricing-home7.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-shape1-home7.png",
+      "url": "https://www.mapidealocal.com/images/bg-shape1-home7.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1933,
+      "file": "snapshot/www/mapidealocal/com/images/bg-shape1-home7.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-up-home7.png",
+      "url": "https://www.mapidealocal.com/images/bg-up-home7.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 24835,
+      "file": "snapshot/www/mapidealocal/com/images/bg-up-home7.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg1-banner-h8.png",
+      "url": "https://www.mapidealocal.com/images/bg1-banner-h8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 28856,
+      "file": "snapshot/www/mapidealocal/com/images/bg1-banner-h8.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg2-banner-h8.png",
+      "url": "https://www.mapidealocal.com/images/bg2-banner-h8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4416,
+      "file": "snapshot/www/mapidealocal/com/images/bg2-banner-h8.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg1-h8.png",
+      "url": "https://www.mapidealocal.com/images/bg1-h8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10489,
+      "file": "snapshot/www/mapidealocal/com/images/bg1-h8.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-box1-h8-1.png",
+      "url": "https://www.mapidealocal.com/images/bg-box1-h8-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4207,
+      "file": "snapshot/www/mapidealocal/com/images/bg-box1-h8-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bgshape1-h8.png",
+      "url": "https://www.mapidealocal.com/images/bgshape1-h8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 15358,
+      "file": "snapshot/www/mapidealocal/com/images/bgshape1-h8.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bgshape2-h8.png",
+      "url": "https://www.mapidealocal.com/images/bgshape2-h8.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 39169,
+      "file": "snapshot/www/mapidealocal/com/images/bgshape2-h8.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-sub-home5.png",
+      "url": "https://www.mapidealocal.com/images/bg-sub-home5.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2461,
+      "file": "snapshot/www/mapidealocal/com/images/bg-sub-home5.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-service1-1.png",
+      "url": "https://www.mapidealocal.com/images/bg-service1-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4711,
+      "file": "snapshot/www/mapidealocal/com/images/bg-service1-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-service2-1.png",
+      "url": "https://www.mapidealocal.com/images/bg-service2-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4481,
+      "file": "snapshot/www/mapidealocal/com/images/bg-service2-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-service3-1.png",
+      "url": "https://www.mapidealocal.com/images/bg-service3-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4951,
+      "file": "snapshot/www/mapidealocal/com/images/bg-service3-1.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-counter-1.jpg",
+      "url": "https://www.mapidealocal.com/images/bg-counter-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 6346,
+      "file": "snapshot/www/mapidealocal/com/images/bg-counter-1.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/rocket-bg.png",
+      "url": "https://www.mapidealocal.com/images/rocket-bg.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6654,
+      "file": "snapshot/www/mapidealocal/com/images/rocket-bg.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/rocket-img.png",
+      "url": "https://www.mapidealocal.com/images/rocket-img.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 28248,
+      "file": "snapshot/www/mapidealocal/com/images/rocket-img.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-block-1.jpg",
+      "url": "https://www.mapidealocal.com/images/bg-block-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 5682,
+      "file": "snapshot/www/mapidealocal/com/images/bg-block-1.jpg"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg1-box.png",
+      "url": "https://www.mapidealocal.com/images/bg1-box.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4632,
+      "file": "snapshot/www/mapidealocal/com/images/bg1-box.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg2-box.png",
+      "url": "https://www.mapidealocal.com/images/bg2-box.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5822,
+      "file": "snapshot/www/mapidealocal/com/images/bg2-box.png"
+    },
+    {
+      "requestedUrl": "https://www.mapidealocal.com/images/bg-cs.png",
+      "url": "https://www.mapidealocal.com/images/bg-cs.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 26798,
+      "file": "snapshot/www/mapidealocal/com/images/bg-cs.png"
+    }
+  ]
+}
